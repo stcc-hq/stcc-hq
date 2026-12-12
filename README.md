@@ -93,12 +93,12 @@ architecture and research objectives.
 
 ---
 
-## Achievements
+## Achievements & Milestones
 
-| Level | Achievement |
-|---|---|
-| Sub-District | 🏆 First Place |
-| District | 🥇 A Grade |
+- 🏆 Successfully completed 5+ competitions.
+- 🚀 Developed three generations of STCC.
+- 🔬 Currently developing STCC V4.0.
+- 💡 Demonstrated smart traffic management solutions.
 
 ## Development Journey
 
